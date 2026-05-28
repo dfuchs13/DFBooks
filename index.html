@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DFBooks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Fredoka:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="DFBooks home">
+          <span class="brand-mark" aria-hidden="true">B</span>
+          <span>DFBooks</span>
+        </a>
+        <div class="nav-links">
+          <a href="#books">Books</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+    </header>
+
+    <main>
+      <section class="book-section" id="books" aria-labelledby="books-title">
+        <div class="section-heading">
+          <p class="eyebrow">Featured books</p>
+          <h2 id="books-title">Pick a book and turn the pages.</h2>
+        </div>
+
+        <div class="book-layout">
+          <aside class="book-list" id="book-list" aria-label="Book list"></aside>
+
+          <section class="reader-panel" aria-label="Flipbook reader">
+            <div class="reader-topbar">
+              <div>
+                <p class="reader-kicker">Now reading</p>
+                <h3 id="active-title">Add your first PDF</h3>
+              </div>
+              <div class="reader-actions">
+                <label class="icon-button upload-button" for="pdf-upload" title="Open a PDF from your computer">
+                  <span aria-hidden="true">+</span>
+                  <span class="visually-hidden">Open a PDF from your computer</span>
+                </label>
+                <input id="pdf-upload" type="file" accept="application/pdf" />
+              </div>
+            </div>
+
+            <div class="flipbook-shell">
+              <div class="loading" id="loading" hidden>Preparing pages...</div>
+              <div class="empty-state" id="empty-state">
+                <p>Drop your PDFs into the book config or open one from your computer.</p>
+              </div>
+              <div id="flipbook" class="flipbook" aria-live="polite"></div>
+            </div>
+
+            <div class="reader-controls" aria-label="Reader controls">
+              <button class="control-button" id="prev-page" type="button" aria-label="Previous page">‹</button>
+              <p id="page-status">No book loaded</p>
+              <button class="control-button" id="next-page" type="button" aria-label="Next page">›</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading">
+          <p class="eyebrow">Let's talk</p>
+          <h2 id="contact-title">Contact me about readings, licensing, or book orders.</h2>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </div>
+          <button class="submit-button" type="submit">Send message</button>
+          <p class="form-note" id="form-note">This opens your email app with the message ready to send.</p>
+        </form>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.min.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

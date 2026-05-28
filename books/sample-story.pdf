@@ -1,0 +1,117 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 432 576] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 175 >>
+stream
+q
+0.86 0.31 0.44 rg
+0 0 432 576 re f
+1 0.98 0.92 rg
+36 52 360 472 re f
+Q
+BT
+/F1 34 Tf
+0.14 0.19 0.27 rg
+72 378 Td
+(Story Shelf) Tj
+0 -54 Td
+/F1 18 Tf
+(A tiny demo book) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 432 576] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 188 >>
+stream
+q
+0.31 0.64 0.72 rg
+0 0 432 576 re f
+1 0.98 0.92 rg
+36 52 360 472 re f
+Q
+BT
+/F1 34 Tf
+0.14 0.19 0.27 rg
+72 378 Td
+(Page One) Tj
+0 -54 Td
+/F1 18 Tf
+(Turn the pages like a real book.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 432 576] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 194 >>
+stream
+q
+0.35 0.64 0.42 rg
+0 0 432 576 re f
+1 0.98 0.92 rg
+36 52 360 472 re f
+Q
+BT
+/F1 34 Tf
+0.14 0.19 0.27 rg
+72 378 Td
+(Page Two) Tj
+0 -54 Td
+/F1 18 Tf
+(Add your own PDFs in the books folder.) Tj
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 432 576] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 178 >>
+stream
+q
+0.96 0.68 0.20 rg
+0 0 432 576 re f
+1 0.98 0.92 rg
+36 52 360 472 re f
+Q
+BT
+/F1 34 Tf
+0.14 0.19 0.27 rg
+72 378 Td
+(The End) Tj
+0 -54 Td
+/F1 18 Tf
+(Ready for your stories.) Tj
+ET
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000133 00000 n 
+0000000313 00000 n 
+0000000538 00000 n 
+0000000718 00000 n 
+0000000956 00000 n 
+0000001136 00000 n 
+0000001380 00000 n 
+0000001561 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+1790
+%%EOF
